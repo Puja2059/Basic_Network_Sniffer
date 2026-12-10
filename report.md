@@ -296,4 +296,3 @@ Potential extensions for future iterations include:
 4. **Postel, J. (RFC Editor)**. (1981). *RFC 793: Transmission Control Protocol (TCP)*. Internet Engineering Task Force (IETF).
 5. **Postel, J. (RFC Editor)**. (1980). *RFC 768: User Datagram Protocol (UDP)*. Internet Engineering Task Force (IETF).
 6. **Mockapetris, P. (RFC Editor)**. (1987). *RFC 1035: Domain Names - Implementation and Specification*. Internet Engineering Task Force (IETF).
-7. **CodeAlpha**. (2026). *Cyber Security Internship Guidelines & Task Syllabus*. Retrieved from [https://codealpha.tech/](https://codealpha.tech/)
