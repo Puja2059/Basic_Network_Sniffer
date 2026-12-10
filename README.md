@@ -103,7 +103,7 @@ The Protocol Analysis & Security Notes section provides educational explanations
 
 ### 6. Automated Testing — 27 Tests Passing
 
-![Automated Tests](screenshots/automated-tests-27-passing.png)
+![Automated Tests](screenshots/automated-tests-27-passing..png)
 
 The project includes an automated Pytest suite that uses synthetic Scapy packets to validate core functionality without relying entirely on unpredictable live network traffic.
 
