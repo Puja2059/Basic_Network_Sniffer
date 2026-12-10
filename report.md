@@ -8,12 +8,9 @@
 ---
 
 ### Student Information
-- **Student Name**: `[Insert Your Name Here]`  
-- **College / University**: `[Insert College / University Name Here]`  
-- **Degree / Major**: `[e.g., B.Tech in Computer Science / Information Security]`  
-- **Internship Period**: `[e.g., October 2026 - November 2026]`  
-- **Submission Date**: `[Insert Date of Submission]`  
-- **Supervisor / Mentor**: CodeAlpha Cyber Security Technical Team  
+- **Student Name**: Puja Bhatt  
+- **College / University**: FarWestern University
+- **Degree / Major**: BE Computer   
 
 ---
 
