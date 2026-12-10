@@ -37,7 +37,7 @@ The application is designed to strengthen practical understanding of the OSI mod
 
 ### 1. Live Capture Dashboard & Real-Time Traffic
 
-![Live Capture Dashboard](screenshots/live-capture-dashboard.jpg)
+![Live Capture Dashboard](screenshots/live-capture-dashboard.png)
 
 The dashboard displays live network traffic alongside protocol statistics. This example shows 122 captured packets, including HTTPS, QUIC, and DNS traffic.
 
@@ -50,7 +50,7 @@ The dashboard displays live network traffic alongside protocol statistics. This 
 
 ### 2. Layer 2 & Layer 3 Packet Dissection
 
-![Layer 2 and Layer 3 Packet Dissection](screenshots/layer2-layer3-dissection.jpg)
+![Layer 2 and Layer 3 Packet Dissection](screenshots/layer2-layer3-dissection.png)
 
 Inspect Ethernet and IPv4 headers to understand how packets are structured at the data-link and network layers.
 
@@ -64,7 +64,7 @@ Inspect Ethernet and IPv4 headers to understand how packets are structured at th
 
 ### 3. Layer 4 Transport Dissection — UDP/DNS
 
-![Layer 4 UDP DNS Dissection](screenshots/layer4-udp-dns-dissection.jpg)
+![Layer 4 UDP DNS Dissection](screenshots/layer4-udp-dns-dissection.png)
 
 Explore UDP transport headers associated with DNS traffic.
 
@@ -78,7 +78,7 @@ Explore UDP transport headers associated with DNS traffic.
 
 ### 4. Protocol Filtering in Action
 
-![Protocol Filtering](screenshots/protocol-filtering.jpg)
+![Protocol Filtering](screenshots/protocol-filtering.png)
 
 Filter the captured packet buffer to focus on DNS traffic instead of reviewing the entire capture session.
 
@@ -90,7 +90,7 @@ Filter the captured packet buffer to focus on DNS traffic instead of reviewing t
 
 ### 5. Protocol Intelligence & Security Context
 
-![Protocol Analysis and Security Notes](screenshots/protocol-analysis-security-notes.jpg)
+![Protocol Analysis and Security Notes](screenshots/protocol-analysis-security-notes.png)
 
 The Protocol Analysis & Security Notes section provides educational explanations of observed protocol behavior. This example shows DNS query information and security context for an observed domain.
 
