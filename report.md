@@ -1,8 +1,6 @@
-# Internship Technical Project Report
+# Technical Project Report
 
-**Task Title**: Task 1 - Basic Network Sniffer  
-**Internship Program**: Cyber Security Internship  
-**Organization**: CodeAlpha  
+**Task Title**:  Basic Network Sniffer  
 **Domain**: Network Security & Packet Forensics  
 
 ---
@@ -16,7 +14,7 @@
 
 ## 1. Abstract
 
-Network packet sniffing and traffic analysis are foundational competencies in modern cybersecurity, incident response, network monitoring, and defensive operations. This project documents the design, architecture, implementation, and evaluation of **Basic Network Sniffer**, an application developed for **CodeAlpha Cyber Security Internship (Task 1)**.
+Network packet sniffing and traffic analysis are foundational competencies in modern cybersecurity, incident response, network monitoring, and defensive operations. This project documents the design, architecture, implementation, and evaluation of **Basic Network Sniffer**, an application developed for **CyberSecurity Understanding and Networking**.
 
 Built on Python 3, Scapy, Npcap, and Tkinter, the application provides a structured, responsive environment for capturing raw network packets on Windows, dissecting multi-layered protocol headers (Ethernet, IPv4, IPv6, TCP, UDP, ICMP, and DNS), calculating live network metrics, executing real-time multi-criteria filtering, and exporting forensic session data into standard CSV and JSON formats. The system is designed with strict adherence to defensive and ethical security principles: promiscuous data harvesting and credential extraction are prohibited, payload previews are strictly truncated and disabled by default, and cryptographic TLS sessions are recognized without attempting decryption. The implementation is verified through an automated test suite comprising 27 unit tests and validated via live traffic capture on Windows 11.
 
