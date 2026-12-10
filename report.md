@@ -272,7 +272,7 @@ The design and usage of network sniffing technology demand strict adherence to l
 
 ## 13. Conclusion
 
-The **Basic Network Sniffer** successfully fulfills all objectives set forth in Task 1 of the CodeAlpha Cyber Security Internship. The application delivers a reliable, multithreaded network sniffer tailored for Windows environments, featuring an intuitive graphical user interface, comprehensive protocol classification, multi-criteria filtering, and metadata export capabilities.
+The **Basic Network Sniffer** application delivers a reliable, multithreaded network sniffer tailored for Windows environments, featuring an intuitive graphical user interface, comprehensive protocol classification, multi-criteria filtering, and metadata export capabilities.
 
 Through rigorous automated unit testing and real-world network traffic capture, the project demonstrates an end-to-end understanding of TCP/IP communication, socket drivers, threading models, and defensive cybersecurity principles.
 
